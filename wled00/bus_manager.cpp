@@ -360,7 +360,11 @@ std::vector<LEDType> BusDigital::getLEDTypes() {
     {TYPE_SK6812_RGBW,   "D",  PSTR("SK6812/WS2814 RGBW")},
     {TYPE_UCS8904,       "D",  PSTR("UCS8904 RGBW")},
     {TYPE_TM1814,        "D",  PSTR("TM1814 RGBW")},
+  #ifdef WLED_FW1906_SMAVISTA
+    {TYPE_FW1906,        "D",  PSTR("SMAVISTA S2 RGBCCT")},
+  #else
     {TYPE_FW1906,        "D",  PSTR("FW1906/WS2811 RGBCCT")},
+  #endif
     {TYPE_WS2805,        "D",  PSTR("WS2805 RGBCCT")},
     {TYPE_SM16825,       "D",  PSTR("SM16825 RGBCCT")},
     {TYPE_WS2812_1CH_X3, "D",  PSTR("WS2811 White")},
